@@ -1,0 +1,3 @@
+In order to use MovieFocus, you first need to install the GuiLib library. Instructions are given on the [GuiLib Installation](https://github.com/UnratedFilmIndustries/GuiLib/wiki/Installation) page. Note that GuiLib only needs to be installed on the client.
+
+Afterwards, you can continue with downloading the actual MovieFocus mod from the [official download page](https://quartercode.com/dl/projects/details?projectId=Unrated%20MovieFocus). Make sure that you download the `main` JAR and **not** the `dev` one! Then, just drop the downloaded JAR into your `mods/` folder, restart Minecraft, and you're ready to go!
