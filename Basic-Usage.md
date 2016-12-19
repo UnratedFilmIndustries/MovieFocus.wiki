@@ -25,3 +25,8 @@ You have probably noticed the visible focal depth indicator in the upper left co
 Of course, having that indicator show in your Minecraft movie wouldn't really please the eye very well. However, rescue's not far! Just press `F1`, and the whole Minecraft HUD disappears, taking with it the depth indicator:
 
 ![Invisible HUD](https://cloud.githubusercontent.com/assets/2351649/21314223/1c9064e0-c5f6-11e6-8571-73d017516a2b.png)
+
+Focus Configurations
+====================
+
+Now that you know how to activate manual focusing and whether your favorite shaderpack is supported, we can continue with actually focusing something instead of just making the screen blurry. Read the [page about focus configurations](Focus Configurations) next.
