@@ -18,10 +18,10 @@ If your screen isn't blurry at this point in time, your selected shaderpack is p
 Hiding the HUD
 ==============
 
-You have probably noticed the visible focus depth indicator in the upper left corner:
+You have probably noticed the visible focal depth indicator in the upper left corner:
 
 ![Visible HUD](https://cloud.githubusercontent.com/assets/2351649/21314187/dcf359dc-c5f5-11e6-86bf-5299c4e136fe.png)
 
-Of course, having that indicator show in your Minecraft movie wouldn't really please the eye very well. However, rescue's not far! Just press `F1`, and the whole Minecraft HUD disappears, taking with it the focus indicator:
+Of course, having that indicator show in your Minecraft movie wouldn't really please the eye very well. However, rescue's not far! Just press `F1`, and the whole Minecraft HUD disappears, taking with it the depth indicator:
 
 ![Invisible HUD](https://cloud.githubusercontent.com/assets/2351649/21314223/1c9064e0-c5f6-11e6-8571-73d017516a2b.png)
