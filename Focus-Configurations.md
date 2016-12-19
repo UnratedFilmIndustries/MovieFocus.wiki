@@ -3,3 +3,12 @@ If you have read and understand the [page introducing you to the basic usage](Ba
 ![Focus configuration dropdown menu in focus settings screen](https://cloud.githubusercontent.com/assets/2351649/21315988/025f2710-c5ff-11e6-9790-0b5af524e6be.png)
 
 There, you can choose one of the following available focus configurations. Each configuration has its individual method for determining the focal depth. By selecting and configuring a focus configuration, you essentially tell MovieFocus what should be focused in which way. Take a look at the following sections for a detailed breakdown of each of the configurations' behaviors.
+
+Fixed Focal Depth
+=================
+
+The first configuration is by far the simplest one. You just tell MovieFocus at which distance objects must lie relative to the camera plane so that they are perfectly sharp. That means that you just set the focal depth to a fixed value:
+
+![Fixed Focal Depth text field](https://cloud.githubusercontent.com/assets/2351649/21319691/88b835cc-c60e-11e6-944d-6a15f4bca794.png)
+
+Notice how the front of the tall grass block in the foreground is in focus, while the back of that same block — and the entire background — is out of focus.
