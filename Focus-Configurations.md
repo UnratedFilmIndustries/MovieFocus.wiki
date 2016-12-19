@@ -1,0 +1,5 @@
+If you have read and understand the [page introducing you to the basic usage](Basic Usage) of MovieFocus, you have probably already seen that the focus settings sidebar (reminder: open with `C`) contains a lot more than just the activation checkbox. Below the checkbox, there's a focus configuration dropdown menu:
+
+![Focus configuration dropdown menu in focus settings screen](https://cloud.githubusercontent.com/assets/2351649/21315988/025f2710-c5ff-11e6-9790-0b5af524e6be.png)
+
+There, you can choose one of the following available focus configurations. Each configuration has its individual method for determining the focal depth. By selecting and configuring a focus configuration, you essentially tell MovieFocus what should be focused in which way. Take a look at the following sections for a detailed breakdown of each of the configurations' behaviors.
