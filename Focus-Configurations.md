@@ -20,4 +20,4 @@ This basically means that you select some kind of object that should be in focus
 
 The following picture depicts the effect of tracking focus on a block. You can see that the tall grass block is always in focus, no matter where the camera is placed:
 
-![Tracking focus demonstration](https://cloud.githubusercontent.com/assets/2351649/21321850/dd6cd73c-c616-11e6-9961-ea00dbb400bf.png)
+![Tracking focus demonstration](https://cloud.githubusercontent.com/assets/2351649/21326520/56933ac0-c62b-11e6-92f0-9bc2faf72f83.png)
