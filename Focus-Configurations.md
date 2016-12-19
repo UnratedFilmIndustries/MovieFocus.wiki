@@ -12,3 +12,12 @@ The first configuration is by far the simplest one. You just tell MovieFocus at 
 ![Fixed Focal Depth text field](https://cloud.githubusercontent.com/assets/2351649/21319691/88b835cc-c60e-11e6-944d-6a15f4bca794.png)
 
 Notice how the front of the tall grass block in the foreground is in focus, while the back of that same block — and the entire background — is out of focus.
+
+Tracking Focus
+==============
+
+This basically means that you select some kind of object that should be in focus, and MovieFocus makes sure that that very object is always perfectly sharp. For example, you could use tracking focus to keep the protagonist of a scene in focus at all times.
+
+The following picture depicts the effect of tracking focus on a block. You can see that the tall grass block is always in focus, no matter where the camera is placed:
+
+![Tracking focus demonstration](https://cloud.githubusercontent.com/assets/2351649/21321850/dd6cd73c-c616-11e6-9961-ea00dbb400bf.png)
