@@ -44,3 +44,10 @@ When you configure the radius just right, you can approximately focus on the sur
 ![Envsphere demonstration](https://cloud.githubusercontent.com/assets/2351649/21390218/0d6fe86e-c786-11e6-820d-289d47fed759.png)
 
 In the left picture, the envsphere radius is set to be way too large. As you can see, the sunflower is totally out of focus, since the focused point — the little yellow dot on the orange envsphere — does not lie on the sunflower at all. Contrary to that, the smaller envsphere radius in the right picture leads to the point of focus lying approximately on the surface of the sunflower, meaning that the flower is in focus now.
+
+Conf: _Focus on Point_
+----------------------
+
+As the name suggests, this focus configuration allows you to focus on a fixed point inside your world. You could focus on a block, a fence post, a sunflower, anything that's static and doesn't move.
+
+When you first select the _Focus on Point_ configuration through the dropdown menu, the focused point is set to (0|0|0).
