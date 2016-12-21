@@ -7,13 +7,13 @@ Using manual focusing requires you to select one of the [supported shaderpacks](
 
 Activating MovieFocus is quite easy. Just press `C` to open the focus settings menu:
 
-![Focus settings screen prior to activation](https://cloud.githubusercontent.com/assets/2351649/21313762/eeebf128-c5f3-11e6-9a27-4820a0b4494b.png)
+![Focus settings screen prior to activation](https://cloud.githubusercontent.com/assets/2351649/21410024/2fd4f14e-c7de-11e6-9d57-f34f01a025c1.png)
 
 Then check the checkbox `Activated ...`, and your screen should turn blurry instantly. Note that any changes that you make in the focus settings screen are immediately applied without you having to click `Finish`. That way, you can setup your focus in a very quick and fluid way.
 
 In the future, it might be quicker to press the toggle key `G` in order to turn the depth of field rendering on or off instead of taking the long way through the settings screen. Of course, all the buttons are configurable in Minecraft's control screen.
 
-![Focus settings screen after activation](https://cloud.githubusercontent.com/assets/2351649/21313800/330b5b32-c5f4-11e6-9d53-f71e9840a785.png)
+![Focus settings screen after activation](https://cloud.githubusercontent.com/assets/2351649/21410023/2fb55a32-c7de-11e6-8ef6-5229b28304b8.png)
 
 If your screen isn't blurry at this point in time, your selected shaderpack is probably not supported. Please try one of the ones which are [listed here](Supported Shaderpacks).
 
@@ -22,11 +22,11 @@ The HUD
 
 You have probably noticed the visible focal depth indicator in the upper left corner. It tells you the distance at which objects must lie relative to the camera plane so that they are perfectly sharp. That distance is given in metres, which is equal to blocks in Minecraft:
 
-![Visible HUD](https://cloud.githubusercontent.com/assets/2351649/21314187/dcf359dc-c5f5-11e6-86bf-5299c4e136fe.png)
+![Visible HUD](https://cloud.githubusercontent.com/assets/2351649/21410044/4517556a-c7de-11e6-803b-64aeef6617f4.png)
 
 Of course, having that indicator show in your Minecraft movie wouldn't really please the eye very well. However, rescue's not far! Just press `F1`, and the whole Minecraft HUD disappears, taking with it the depth indicator:
 
-![Invisible HUD](https://cloud.githubusercontent.com/assets/2351649/21314223/1c9064e0-c5f6-11e6-8571-73d017516a2b.png)
+![Invisible HUD](https://cloud.githubusercontent.com/assets/2351649/21410043/44f91ae6-c7de-11e6-992f-12c645db7409.png)
 
 Focus Configurations
 ====================
