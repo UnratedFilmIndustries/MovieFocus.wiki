@@ -22,7 +22,7 @@ The HUD
 
 You have probably noticed the visible focal depth indicator in the upper left corner. It tells you the distance at which objects must lie relative to the camera plane so that they are perfectly sharp. That distance is given in metres, which is equal to blocks in Minecraft:
 
-![Visible HUD](https://cloud.githubusercontent.com/assets/2351649/21410044/4517556a-c7de-11e6-803b-64aeef6617f4.png)
+![Visible HUD](https://cloud.githubusercontent.com/assets/2351649/21410070/67b78bc6-c7de-11e6-9844-3166ae243af8.png)
 
 Of course, having that indicator show in your Minecraft movie wouldn't really please the eye very well. However, rescue's not far! Just press `F1`, and the whole Minecraft HUD disappears, taking with it the depth indicator:
 
