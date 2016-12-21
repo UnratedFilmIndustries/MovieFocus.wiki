@@ -1,6 +1,6 @@
 If you have read and understand the [page introducing you to the basic usage](Basic Usage) of MovieFocus, you have probably already seen that the focus settings sidebar, which you can open by pressing `C`, contains a lot more than just the activation checkbox. Below that very checkbox, there lie the wonders of the focus configuration dropdown menu:
 
-![Focus configuration dropdown menu in focus settings screen](https://cloud.githubusercontent.com/assets/2351649/21315988/025f2710-c5ff-11e6-9790-0b5af524e6be.png)
+![Focus configuration dropdown menu in focus settings screen](https://cloud.githubusercontent.com/assets/2351649/21410085/7ce1d498-c7de-11e6-86dd-bfbe51df354e.png)
 
 In that menu, you can choose one of the following available focus configurations. Each configuration has its individual method for determining the focal depth. By selecting and configuring a focus configuration, you essentially tell MovieFocus what should be focused in what way. Take a look at the following sections for a detailed breakdown of each of the configurations' behaviors.
 
@@ -9,7 +9,7 @@ Conf: _Fixed Focal Depth_
 
 The first configuration is by far the simplest one. You just tell MovieFocus at which distance objects must lie relative to the camera plane so that they are perfectly sharp. That means that you just set the focal depth to a fixed value:
 
-![Fixed Focal Depth text field](https://cloud.githubusercontent.com/assets/2351649/21319691/88b835cc-c60e-11e6-944d-6a15f4bca794.png)
+![Fixed Focal Depth text field](https://cloud.githubusercontent.com/assets/2351649/21410094/8c56a9ee-c7de-11e6-9365-f4e305358110.png)
 
 Notice how the front of the tall grass block in the foreground is in focus, while the back of that same block — and the entire background — is out of focus.
 
