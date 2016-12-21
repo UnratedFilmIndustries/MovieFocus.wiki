@@ -27,17 +27,17 @@ Envspheres
 
 Say you want to track focus on a point `X` in your world. The first way that comes to mind in order to do that is to adjust the focal distance so that it is equal to the distance between `X` and the camera:
 
-![Tracked focal distance without envsphere](https://cdn.rawgit.com/LoadingByte/b87a21704d97be16c16820a7d93c2916/raw/9c3b313565c6b8e0339c272d40711e8991461aba/%2520Auxiliary~UnratedFilmIndustries~MovieFocus~Tracked%2520focal%2520distance%2520without%2520envsphere.svg)
+![Tracked focal distance without envsphere](https://cdn.rawgit.com/LoadingByte/b87a21704d97be16c16820a7d93c2916/raw/15fc3a76a14297c638b478e5fbd666618112d2e0/%2520Auxiliary~UnratedFilmIndustries~MovieFocus~Tracked%2520focal%2520distance%2520without%2520envsphere.svg)
 
 Imagine what happens if the target is the center of a block. Our camera would always focus on the center, which isn't even visible since it's _the center_. It would however not focus on the surface of the block, which is the behavior we actually want. But don't panic, envspheres come to the rescue!
 
 An envspheres basically is a virtual sphere around the target. Its radius can be freely configured. In case the radius is 0, the behavior is the same as with no envsphere. If the radius is greater than zero however, the camera will focus on the point on the envsphere which is nearest to the camera, just like this:
 
-![Tracked focal distance with envsphere at camera position 1](https://cdn.rawgit.com/LoadingByte/0ee6ae94ecf1254613c468e879bc3d3e/raw/b20ebbbbfcf5e874a9480c61eb4b745c42f603ba/%2520Auxiliary~UnratedFilmIndustries~MovieFocus~Tracked%2520focal%2520distance%2520with%2520envsphere%2520at%2520camera%2520position%25201.svg)
+![Tracked focal distance with envsphere at camera position 1](https://cdn.rawgit.com/LoadingByte/0ee6ae94ecf1254613c468e879bc3d3e/raw/a38e611262d7a9f43452d17a968502197d785c76/%2520Auxiliary~UnratedFilmIndustries~MovieFocus~Tracked%2520focal%2520distance%2520with%2520envsphere%2520at%2520camera%2520position%25201.svg)
 
 When you move the camera, the focused point will stay on the envsphere, and it'll always be the point that's nearest to the camera:
 
-![Tracked focal distance with envsphere at camera position 2](https://cdn.rawgit.com/LoadingByte/4c3689565069ea7496d31032e23b6cab/raw/dc684f126512c5f1202c6aa166e85a0f2954e637/%2520Auxiliary~UnratedFilmIndustries~MovieFocus~Tracked%2520focal%2520distance%2520with%2520envsphere%2520at%2520camera%2520position%25202.svg)
+![Tracked focal distance with envsphere at camera position 2](https://cdn.rawgit.com/LoadingByte/4c3689565069ea7496d31032e23b6cab/raw/cae7b662f406f59302378e063a966774448b3351/%2520Auxiliary~UnratedFilmIndustries~MovieFocus~Tracked%2520focal%2520distance%2520with%2520envsphere%2520at%2520camera%2520position%25202.svg)
 
 When you configure the radius just right, you can approximately focus on the surface of a block, even a smaller block like a fence, the eyes of a person and so on. In the following example, the goal is to focus on a sunflower:
 
