@@ -16,7 +16,7 @@ Notice how the front of the tall grass block in the foreground is in focus, whil
 Tracking Focus
 ==============
 
-This basically means that you select some kind of object that should be in focus, and MovieFocus makes sure that that very object is always perfectly sharp. For example, you could use tracking focus to keep the protagonist of a scene in focus at all times.
+Before we get any deeper into the tracking focus mechanisms, let's talk about tracking focus in general. It basically means that you select some kind of object that should be in focus, and MovieFocus makes sure that that very object is always perfectly sharp. For example, you could use tracking focus to keep the protagonist of a scene in focus at all times.
 
 The following picture depicts the effect of tracking focus on a block. You can see that the tall grass block is always in focus, no matter where the camera is placed:
 
