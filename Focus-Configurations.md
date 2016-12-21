@@ -1,4 +1,4 @@
-If you have read and understand the [page introducing you to the basic usage](Basic Usage) of MovieFocus, you have probably already seen that the focus settings sidebar, which you can open by pressing `C`, contains a lot more than just the activation checkbox. Below that very checkbox, there lie the wonders of the focus configuration dropdown menu:
+If you have read and understood the [page introducing you to the basic usage](Basic Usage) of MovieFocus, you have probably already seen that the focus settings sidebar, which you can open by pressing `C`, contains a lot more than just the activation checkbox. Below that very checkbox, there lie the wonders of the focus configuration dropdown menu:
 
 ![Focus configuration dropdown menu in focus settings screen](https://cloud.githubusercontent.com/assets/2351649/21410085/7ce1d498-c7de-11e6-86dd-bfbe51df354e.png)
 
