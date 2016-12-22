@@ -13,6 +13,8 @@ The first configuration is by far the simplest one. You just tell MovieFocus at 
 
 Notice how the front of the tall grass block in the foreground is in focus, while the back of that same block — and the entire background — is out of focus.
 
+You can actually adjust the fixed focal depth while filming by simply turning the mouse wheel.
+
 Tracking Focus
 ==============
 
