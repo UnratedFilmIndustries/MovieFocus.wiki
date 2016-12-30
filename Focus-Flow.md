@@ -40,7 +40,7 @@ The back button at the bottom just leads back to the focus flow list screen, the
 
 Note that any changes that you make in the focus settings screen are immediately applied without you having to click anything. That way, you can setup your focus in a very quick and fluid way.
 
-Well enough, now you know how to edit focus configurations *in general*. But you have no idea how each of the different types of configurations works. Please refer to the [page about focus configurations](Focus Configurations) for further information.
+Well enough, now you know how to edit focus configurations *in general*. But as of yet, you have no idea how each of the different types of configurations works. Please refer to the [page about focus configurations](Focus Configurations) for further information.
 
 Launching the Focus Flow
 ========================
