@@ -48,14 +48,13 @@ Conf: _Focus on Point_
 
 As the name suggests, this focus configuration allows you to focus on a fixed point inside your world. You could focus on a block, a fence post, a sunflower, anything that's static and doesn't move.
 
-When you first select the _Focus on Point_ configuration through the dropdown menu, the focused point is set to (0|0|0). You probably want to focus on a certain block, so in order to get a rough estimate, you can use the `Select Block` button. Just click it, exit the GUI and right-click a block, and its coordinates will be loaded right into the focused point coordinate fields!
+When you first select the _Focus on Point_ configuration through the dropdown menu, the focused point is set to (0|0|0). You probably want to focus on a certain block, so in order to get a rough estimate, you can use the `Select Block` button. Just click it, right-click a block, and its coordinates will be loaded right into the focused point coordinate fields!
 
-![Focus on Point: Select Block button](https://cloud.githubusercontent.com/assets/2351649/21409704/f02234b4-c7db-11e6-831d-c158aaacba82.png)
+![Focus on Point: Block selection](https://cloud.githubusercontent.com/assets/2351649/21569474/62bac986-cebd-11e6-8350-e02ea0d53355.gif)
 
-The loaded coordinates are rough however, and in the case of this flower, they don't really describe where we want the focus to lie very well. In order to fix that, we need to tweak both the object center coordinates and the envsphere radius so that they fit the flower:
+The loaded coordinates are rough however, and in the case of this flower, they don't really describe where we want the focus to lie very well. In order to fix that, we need to tweak both the object center coordinates and the envsphere radius so that they fit the flower. The gizmo which is displayed in the center of the screen shows you the different axes (red stands for `X`, green for `Y` and blue for `Z`) so that you don't have to try and randomly put in values to find out.
 
-![Focus on Point: Raw block selection](https://cloud.githubusercontent.com/assets/2351649/21409761/4f7413f6-c7dc-11e6-8d33-37758d836d83.png)
-![Focus on Point: Tweaked block selection](https://cloud.githubusercontent.com/assets/2351649/21409762/516588a2-c7dc-11e6-80c0-df60d33b7713.png)
+![Focus on Point: Tweaking the block selection](https://cloud.githubusercontent.com/assets/2351649/21569767/2168e5a0-cec0-11e6-8007-80560da938c3.gif)
 
 Now that the envsphere seems to be in the right place, let's try making a nice shot of your newly focused flower:
 
