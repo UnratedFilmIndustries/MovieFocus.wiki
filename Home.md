@@ -5,7 +5,7 @@ Getting started
 
 * [Is my shaderpack supported?](Supported Shaderpacks)
 * [Installation](Installation)
-* [Basic Usage](Basic Usage)
+* [Focus Flow](Focus Flow)
 * [Focus Configurations](Focus Configurations)
 
 License
