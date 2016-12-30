@@ -1,19 +1,15 @@
-If you have read and understood the [page introducing you to the basic usage](Basic Usage) of MovieFocus, you have probably already seen that the focus settings sidebar, which you can open by pressing `C`, contains a lot more than just the activation checkbox. Below that very checkbox, there lie the wonders of the focus configuration dropdown menu:
-
-![Focus configuration dropdown menu in focus settings screen](https://cloud.githubusercontent.com/assets/2351649/21410085/7ce1d498-c7de-11e6-86dd-bfbe51df354e.png)
-
-In that menu, you can choose one of the following available focus configurations. Each configuration has its individual method for determining the focal depth. By selecting and configuring a focus configuration, you essentially tell MovieFocus what should be focused in what way. Take a look at the following sections for a detailed breakdown of each of the configurations' behaviors.
+If you have read and understood the [page introducing you to the basic usage](Focus Flow) of MovieFocus, you should be familiar with the concept of focus flow entries. Each focus flow entry has a focus configuration which defines how that entry should pull focus. There are different types of configurations, and each of them has its individual method for determining the focal depth. By selecting and configuring a focus configuration, you essentially tell MovieFocus what should be focused in which way. Take a look at the following sections for a detailed breakdown of each of the configurations' behaviors.
 
 Conf: _Fixed Focal Depth_
 =========================
 
 The first configuration is by far the simplest one. You just tell MovieFocus at which distance objects must lie relative to the camera plane so that they are perfectly sharp. That means that you just set the focal depth to a fixed value:
 
-![Fixed Focal Depth text field](https://cloud.githubusercontent.com/assets/2351649/21410094/8c56a9ee-c7de-11e6-9365-f4e305358110.png)
+![Fixed focal depth text field](https://cloud.githubusercontent.com/assets/2351649/21569245/6d53ddbc-cebb-11e6-8924-f6e8a07a4db1.gif)
 
-Notice how the front of the tall grass block in the foreground is in focus, while the back of that same block — and the entire background — is out of focus.
+Notice how when set to a small focal depth, the front of the tall grass block in the foreground is in focus, while the back of that same block — and the entire background — is out of focus. When the focal depth is changed to a larger value, the effect reverses.
 
-You can actually adjust the fixed focal depth while filming by simply turning the mouse wheel.
+Note that you can actually adjust the fixed focal depth while filming by simply turning the mouse wheel.
 
 Tracking Focus
 ==============
