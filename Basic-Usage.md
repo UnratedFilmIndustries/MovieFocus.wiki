@@ -1,13 +1,25 @@
 When you first fire up Minecraft with MovieFocus and all its prerequisites installed, you see ... nothing. You might get a bit lost at the sight of the whole emptiness which awaits you, but don't worry, this guide will show you how to activate manual focusing and see what's actually going on.
 
-Activation
-==========
-
 Using manual focusing requires you to select one of the [supported shaderpacks](Supported Shaderpacks). If you haven't done that yet, please do it now. In case you're not sure whether your shaderpack is supported or not, just continue on. We'll test that together.
 
-Activating MovieFocus is quite easy. Just press `C` to open the focus settings menu:
+Focus Flow
+==========
 
-![Focus settings screen prior to activation](https://cloud.githubusercontent.com/assets/2351649/21410024/2fd4f14e-c7de-11e6-9d57-f34f01a025c1.png)
+MovieFocus only registers a single key which does does different things depending on what the state of the program is. That magical key is called the "Focus Flow Key", and by default, it is set to `F`. You can press it to open the focus flow menu:
+
+![Empty focus flow](https://cloud.githubusercontent.com/assets/2351649/21565123/496b137e-ce94-11e6-9ca3-3178c7be37e4.png)
+
+What you see now is nothing more than an empty screen, but it's more than that. Let's just click on each one of the encircled `+` buttons at the bottom and see what happens:
+
+![Three random focus flow entries](https://cloud.githubusercontent.com/assets/2351649/21565063/8017855c-ce93-11e6-8888-356dfcb4678b.png)
+
+Our focus flow list has suddenly filled up with three entries. But what does it mean? What are these focus flow entries useful for?
+
+Well 
+
+Each line contains buttons to move the entry up, move it down, or delete it. The `Edit` button allows you to — as you might guess — edit the entry, but we'll come back to that later.
+
+
 
 Then check the checkbox `Activated ...`, and your screen should turn blurry instantly. Note that any changes that you make in the focus settings screen are immediately applied without you having to click `Finish`. That way, you can setup your focus in a very quick and fluid way.
 
