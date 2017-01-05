@@ -45,7 +45,9 @@ Well enough, now you know how to edit focus flow entries _in general_. But as of
 Launching the Focus Flow
 ========================
 
-Say you have set up all your focus flow entries with their focus configurations in a nice sequence.
+Say you have finished configuring all your focus flow entries for your next scene. Now you, of course, want to run it and capture some amazing footage using your custom focusing setup.
+
+Have you noticed the big button which says `Launch Flow`? Yeah, it does exactly what you think it does.
 
 The HUD
 =======
