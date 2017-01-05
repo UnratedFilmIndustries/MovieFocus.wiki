@@ -15,9 +15,9 @@ What you see now is nothing more than an empty screen, but it's more than that. 
 
 Our focus flow list has suddenly filled up with three entries. But what does it mean? What are these focus flow entries useful for?
 
-To understand that, we must first take a leap and think about what happens when we actually record a shot. Say we want to first focus on our protagonist, but then, he walks out of the room. What do we do? Well, every sensible cinematographer would probably search another person or object to focus on, i.e. the actor that speaks next. So we need to have a way to define a *flow* of different focus configurations that are executed after each other throughout the shot. The focus flow list does exactly that. It allows you to put different focus configurations like *focus on Carol* and *focus on this plant* into an order and execute them after each other later on. Make sure you understand this concept of the focus flow, since it's gonna be vital all throughout the rest of this guide.
+To understand that, we must first take a leap and think about what happens when we actually record a shot. Say we want to first focus on our protagonist, but then, he walks out of the room. What do we do? Well, every sensible cinematographer would probably search another person or object to focus on, i.e. the actor that speaks next. So we need to have a way to define a _flow_ of different focus configurations that are executed after each other throughout the shot. The focus flow list does exactly that. It allows you to put different focus configurations like _focus on Carol_ and _focus on this plant_ into an order and execute them after each other later on. Make sure you understand this concept of the focus flow, since it's gonna be vital all throughout the rest of this guide.
 
-Back to the focus flow GUI screen. The `+` buttons at the bottom add new focus configurations to the list, i.e. `Focus on Entity`. In the list itself, each line contains buttons to move the entry up, move it down, or delete it. The `Edit` button allows you to — as you might guess — edit the entry, but we'll come back to that later. Then there's a text field which you can use to title entry so that you will recognize it later on. Finally, the label at the right side shows you what kind of focus configuration the entry implements.
+Back to the focus flow GUI screen. The `+` buttons at the bottom add new focus flow entries with an according focus configuration to the list, i.e. `Focus on Entity`. In the list itself, each line contains buttons to move the entry up, move it down, or delete it. The `Edit` button allows you to — as you might guess — edit the entry, but we'll come back to that later. Then there's a text field which you can use to title entry so that you will recognize it later on. Finally, the label at the right side shows you what kind of focus configuration the entry implements.
 
 Editing Entries
 ===============
@@ -38,14 +38,14 @@ The back button at the bottom just leads back to the focus flow list screen, the
 
 ![Editing a focus flow entry without trying it out](https://cloud.githubusercontent.com/assets/2351649/21565679/3bb66b00-ce9b-11e6-9a4e-265123635229.png)
 
-Note that any changes that you make in the focus settings screen are immediately applied without you having to click anything. That way, you can setup your focus in a very quick and fluid way.
+Note that any changes that you make in the focus settings screen are immediately applied without you having to click anything. That way, you can create your focus setup in a very quick and fluid way.
 
-Well enough, now you know how to edit focus configurations *in general*. But as of yet, you have no idea how each of the different types of configurations works. Please refer to the [page about focus configurations](Focus Configurations) for further information.
+Well enough, now you know how to edit focus flow entries _in general_. But as of yet, you have no idea how each of the different types of focus configurations works. Please refer to the [page about focus configurations](Focus Configurations) for further information.
 
 Launching the Focus Flow
 ========================
 
-TODO
+Say you have set up all your focus flow entries with their focus configurations in a nice sequence.
 
 The HUD
 =======
