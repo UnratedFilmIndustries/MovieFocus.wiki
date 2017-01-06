@@ -49,18 +49,10 @@ Say you have finished configuring all your focus flow entries for your next scen
 
 Have you noticed the big button which says `Launch Flow`? Yeah, it does exactly what you think it does.
 
-The HUD
-=======
+![Launching the focus flow](https://cloud.githubusercontent.com/assets/2351649/21729031/8a38bafe-d449-11e6-8064-4ed74ff3ff2e.gif)
 
-You have probably noticed the visible focal depth indicator in the upper left corner. It tells you the distance at which objects must lie relative to the camera plane so that they are perfectly sharp. That distance is given in metres, which is equal to blocks in Minecraft:
+Once in the flow, the HUD in the top left corner displays some information, including the current focal depth. That value tells you the distance at which objects must lie relative to the camera plane so that they are perfectly sharp. The distance is given in metres, which is equal to Minecraft blocks.
 
-![Visible HUD](https://cloud.githubusercontent.com/assets/2351649/21410070/67b78bc6-c7de-11e6-9844-3166ae243af8.png)
+Moreover, the HUD shows the name and title of the focus configuration which is producing the focal depth, and some hints how to use the focus flow. You can press your flow key (`F` by default) to advance to the next focus flow entry; pressing `F1` hides the entire GUI and HUD so that you can really focus on your action. Let's start flowing and recording!
 
-Of course, having that indicator show in your Minecraft movie wouldn't really please the eye very well. However, rescue's not far! Just press `F1`, and the whole Minecraft HUD disappears, taking with it the depth indicator:
-
-![Invisible HUD](https://cloud.githubusercontent.com/assets/2351649/21410043/44f91ae6-c7de-11e6-992f-12c645db7409.png)
-
-Focus Configurations
-====================
-
-Now that you know how to activate manual focusing and whether your favorite shaderpack is supported, we can continue with actually focusing something instead of just making the screen blurry. Read the [page about focus configurations](Focus Configurations) next.
+![Flowing focus demo](https://cloud.githubusercontent.com/assets/2351649/21728840/90be6e10-d448-11e6-87e3-686bb811e79d.gif)
