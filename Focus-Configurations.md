@@ -48,7 +48,7 @@ Conf: _Focus on Point_
 
 As the name suggests, this focus configuration allows you to focus on a fixed point inside your world. You could focus on a block, a fence post, a sunflower, anything that's static and doesn't move.
 
-When you first select the _Focus on Point_ configuration through the dropdown menu, the focused point is set to (0|0|0). You probably want to focus on a certain block, so in order to get a rough estimate, you can use the `Select Block` button. Just click it, right-click a block, and its coordinates will be loaded right into the focused point coordinate fields!
+When you create a new _Focus on Point_ configuration, the focused point is initially set to (0|0|0). You probably want to focus on a certain block, so in order to get a rough estimate, you can use the `Select Block` button. Just click it, right-click a block, and its coordinates will be loaded right into the focused point coordinate fields!
 
 ![Focus on Point: Block selection](https://cloud.githubusercontent.com/assets/2351649/21569474/62bac986-cebd-11e6-8350-e02ea0d53355.gif)
 
@@ -59,3 +59,20 @@ The loaded coordinates are rough however, and in the case of this flower, they d
 Now that the envsphere seems to be in the right place, let's try making a nice shot of your newly focused flower:
 
 ![Focusing on a flower](https://cloud.githubusercontent.com/assets/2351649/21409787/951d30b8-c7dc-11e6-9e66-88ac7782c6e0.png)
+
+Conf: _Focus on Entity_
+-----------------------
+
+In contrast to the previous _Focus on Point_ configuration which only tracks static objects, this one follows an entity around and makes sure it's always in focus and as sharp as you can get it to be.
+
+When you create a new _Focus on Entity_ configuration, it doesn't focus any entity initially. You can however use the `Select Entity` button to tell the focus configuration which entity should be tracked. Just click it, right-click an entity, and it will be loaded right into your focus configuration!
+
+![Focus on Entity: Entity selection](https://cloud.githubusercontent.com/assets/2351649/21730542/77f6d27a-d450-11e6-94e6-a53c077d5c97.gif)
+
+By default, the envsphere radius is set to `0.5`. For the villager however, we have to adjust it slightly in order to focus on the villager's eyes and not the air in front of him:
+
+![Focus on Entity: Tweaking the envsphere](https://cloud.githubusercontent.com/assets/2351649/21730548/7d60d922-d450-11e6-9050-5fe7da48a2b0.gif)
+
+Now that the envsphere seems to be in the right place, let's try making a nice shot of your newly focused villager:
+
+![Focusing on a villager](https://cloud.githubusercontent.com/assets/2351649/21730549/81435f56-d450-11e6-8c9c-f786344a95ac.png)
