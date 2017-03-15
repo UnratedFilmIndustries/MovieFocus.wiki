@@ -1,6 +1,6 @@
 When you first fire up Minecraft with MovieFocus and all its prerequisites installed, you see ... nothing. You might get a bit lost at the sight of the whole emptiness which awaits you, but don't worry, this guide will show you how to activate manual focusing and see what's actually going on.
 
-Using manual focusing requires you to select one of the [supported shaderpacks](Supported Shaderpacks). If you haven't done that yet, please do it now. In case you're not sure whether your shaderpack is supported or not, just continue on. We'll test that together.
+Using manual focusing requires you to select one of the [supported shaderpacks](Supported-Shaderpacks). If you haven't done that yet, please do it now. In case you're not sure whether your shaderpack is supported or not, just continue on. We'll test that together.
 
 Understanding the Focus Flow
 ============================
@@ -30,7 +30,7 @@ A new screen opens up, the focus flow entry screen:
 
 ![Editing a focus flow entry](https://cloud.githubusercontent.com/assets/2351649/21565472/d0433d50-ce98-11e6-90e8-b465bff47381.png)
 
-And suddenly, everything turns blurry. That's because when you edit a focus flow entry, it is automatically activated. In the top left corner, you can see that current calculated focal depth, and since it's zero, you're practically focusing on the camera itself and nothing else. **If the screen didn't turn blurry at this point, your selected shaderpack is probably not supported. Please try one of the ones which are [listed here](Supported Shaderpacks).**
+And suddenly, everything turns blurry. That's because when you edit a focus flow entry, it is automatically activated. In the top left corner, you can see that current calculated focal depth, and since it's zero, you're practically focusing on the camera itself and nothing else. **If the screen didn't turn blurry at this point, your selected shaderpack is probably not supported. Please try one of the ones which are [listed here](Supported-Shaderpacks).**
 
 Let's take a look at the GUI. Notice the red block at the right. Normally, that's the place where the configuration-specific settings are displayed, but it's censored for now because we want to look at the general functionality of the screen first.
 
@@ -40,7 +40,7 @@ The back button at the bottom just leads back to the focus flow list screen, the
 
 Note that any changes that you make in the focus settings screen are immediately applied without you having to click anything. That way, you can create your focus setup in a very quick and fluid way.
 
-Well enough, now you know how to edit focus flow entries _in general_. But as of yet, you have no idea how each of the different types of focus configurations works. Please refer to the [page about focus configurations](Focus Configurations) for further information.
+Well enough, now you know how to edit focus flow entries _in general_. But as of yet, you have no idea how each of the different types of focus configurations works. Please refer to the [page about focus configurations](Focus-Configurations) for further information.
 
 Launching the Focus Flow
 ========================
