@@ -3,10 +3,10 @@ MovieFocus is a Minecraft mod that allows for a more flexible usage of depth of 
 Getting started
 ===============
 
-* [Is my shaderpack supported?](Supported Shaderpacks)
+* [Is my shaderpack supported?](Supported-Shaderpacks)
 * [Installation](Installation)
-* [Focus Flow](Focus Flow)
-* [Focus Configurations](Focus Configurations)
+* [Focus Flow](Focus-Flow)
+* [Focus Configurations](Focus-Configurations)
 
 License
 =======
